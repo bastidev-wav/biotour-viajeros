@@ -1,0 +1,109 @@
+{
+  "expo": {
+    "name": "BioTour",
+    "slug": "biotour-viajeros",
+    "owner": "youngriggz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f6f4e4",
+    "scheme": [
+      "biotour",
+      "fb2104734743494231",
+      "cl.biotour.viajeros"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "cl.biotour.viajeros",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "BioTour usa tu ubicación para mostrarte experiencias cercanas en el Biobío.",
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "com.googleusercontent.apps.564034009794-7n1kbh02kmeemnhr6onnuq6mnjtslbr9"
+            ]
+          }
+        ]
+      }
+    },
+    "android": {
+      "package": "cl.biotour.viajeros",
+      "adaptiveIcon": {
+        "backgroundColor": "#808c07",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#f6f4e4",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 180
+        }
+      ],
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24,
+            "compileSdkVersion": 37,
+            "targetSdkVersion": 37
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#4d6d48"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BioTour necesita acceso a tus fotos para que puedas adjuntar imágenes en los mensajes."
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.564034009794-7n1kbh02kmeemnhr6onnuq6mnjtslbr9"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "apiBaseUrl": "https://biotourchile.cl/api/v1",
+      "googleWebClientId": "564034009794-7sjnuu120424ahcg3vh6qk23cfpob7g6.apps.googleusercontent.com",
+      "googleAndroidClientId": "564034009794-tp3v9rc4ues3n3p66topnc4fl0vch7mr.apps.googleusercontent.com",
+      "googleIosClientId": "564034009794-7n1kbh02kmeemnhr6onnuq6mnjtslbr9.apps.googleusercontent.com",
+      "facebookAppId": "2104734743494231",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f3a25d00-39af-4709-ba3f-e2630ba4d2b9"
+      }
+    }
+  }
+}
